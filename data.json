@@ -1,46 +1,45 @@
 {
   "actions": [
-    "Did a routine review of the Meta campaigns: results, how the ads delivered, and whether conversion tracking counted correctly.",
-    "Turned off two older ads in the main campaign on Dec 9 that were not performing, to spend the budget better.",
-    "Added and turned on a new ad set on Dec 9 to test the weekend plans text and GIF ads for more results."
+    "Dec 16: lowered the main sign-up campaign budget from $32 to $16 a day.",
+    "Dec 16: turned off the 'Promoting Redlands Now' page campaign."
   ],
   "alarms": [],
   "campaigns": [
     {
-      "campaign_name": "KS- COLD- Redlands Now.Com- Lead Conversion-CBO",
-      "cost_per_lpv": 0.74,
-      "cost_per_result": 0.81,
-      "cpc": 0.69,
-      "cpm": 24.22,
-      "impressions": 9182,
-      "landing_page_views": 300,
-      "link_clicks": 321,
+      "campaign_name": "KS- COLD- Redlands Now.Com- Lead Conversion-CBO- Scaled Back 12.16.2026",
+      "cost_per_lpv": 0.7,
+      "cost_per_result": 0.76,
+      "cpc": 0.64,
+      "cpm": 26.68,
+      "impressions": 7537,
+      "landing_page_views": 287,
+      "link_clicks": 314,
       "messages": 0,
-      "pixel_leads": 274,
+      "pixel_leads": 265,
       "platform": "Meta",
-      "reach": 5246,
+      "reach": 4885,
       "result_type": "Website leads",
-      "results": 274.0,
-      "spend": 222.38,
+      "results": 265.0,
+      "spend": 201.08,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     },
     {
-      "campaign_name": "[09/30/2025] Promoting Redlands Now",
+      "campaign_name": "[PAUSED 12.16.25] [09/30/2025] Promoting Redlands Now",
       "cost_per_lpv": null,
       "cost_per_result": 0.01,
-      "cpc": 7.11,
-      "cpm": 12.28,
-      "impressions": 1158,
+      "cpc": 2.67,
+      "cpm": 12.39,
+      "impressions": 862,
       "landing_page_views": 0,
-      "link_clicks": 2,
+      "link_clicks": 4,
       "messages": 0,
       "pixel_leads": 0,
       "platform": "Meta",
-      "reach": 1005,
+      "reach": 747,
       "result_type": "Reach",
-      "results": 1005.0,
-      "spend": 14.22,
+      "results": 747.0,
+      "spend": 10.68,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     }
@@ -49,83 +48,83 @@
   "currency": "USD",
   "daily": [],
   "display_name": "Redlands Now",
-  "generated_at": "2026-12-11T05:19:05.529405-08:00",
+  "generated_at": "2026-12-18T05:19:33.953974-08:00",
   "headline": [
     {
       "format": "money",
       "key": "spend",
       "label": "Ad spend",
-      "prior": 240.91,
+      "prior": 236.78,
       "trend": [
-        241.96,
         237.26,
         233.0,
         237.96,
         234.76,
         236.95,
         240.91,
-        236.6
+        236.78,
+        211.76
       ],
-      "value": 236.6
+      "value": 211.76
     },
     {
       "format": "int",
       "key": "reach",
       "label": "Reach",
-      "prior": 5384,
+      "prior": 6257,
       "trend": [
-        6541,
         6035,
         7413,
         7308,
         7268,
         5803,
         5384,
-        6251
+        6257,
+        5632
       ],
-      "value": 6251
+      "value": 5632
     },
     {
       "format": "int",
       "key": "link_clicks",
       "label": "Link clicks",
-      "prior": 334,
+      "prior": 323,
       "trend": [
-        421,
         430,
         347,
         380,
         393,
         383,
         334,
-        323
+        323,
+        318
       ],
-      "value": 323
+      "value": 318
     },
     {
       "format": "int",
       "key": "landing_page_views",
       "label": "Landing page views",
-      "prior": 294,
+      "prior": 300,
       "trend": [
-        360,
         352,
         305,
         332,
         343,
         330,
         294,
-        300
+        300,
+        287
       ],
-      "value": 300
+      "value": 287
     }
   ],
   "insight": null,
   "insights": {
-    "creative": "The top ad, the Winner Iterations image, opens with \"RedlandsNow didn't launch. It detonated.\" and tells the story of a fast-growing hometown newsletter, with a free subscribe offer. It brought 153 leads at $0.67 each. The next best, an existing post, opens \"Something big is brewing in town.\" (55 leads at $0.93). Both sell the growth story. Worth testing a new image that keeps that hook but shows a preview of a real issue, so people see what they get.",
-    "doing": "Meta counted 274 website leads at $0.86 each, up from 237 leads at $1.02 each the week before, on about the same ad spend ($236.60 against $240.91).",
-    "look_into": "The page-follow campaign spent $14.22 and reached 1,005 people but brought no leads, likely because it asks for page follows, not sign-ups. Worth confirming it is still wanted.",
-    "next": "We recommend giving the new weekend plans ad set a full week before judging it, then moving budget toward whichever version costs less per lead."
+    "creative": "The existing post 'Something big is brewing in town', which says the newsletter grew over 300% and asks locals to claim a spot, brought 133 sign-ups at $0.60. The 'RedlandsNow didn't launch. It detonated.' image brought 105 at $0.65. The weekend plans image with the same copy brought 19 at $1.44. Worth testing the 'Something big is brewing' opening on a fresh picture, since it is now the cheapest ad.",
+    "doing": "Meta counted 265 sign-ups at $0.80 each on $211.76 of ad spend, against 274 at $0.86 the week before. CRM leads are not available because no subscriber list is connected.",
+    "look_into": "Reach fell to 5,632 people from 6,257 the week before. The weekend plans text and GIF image cost $3.21 a sign-up, against $0.60 to $1.44 on the other top ads.",
+    "next": "We recommend watching the first full week at the lower daily budget, then moving its spend toward the 'Something big is brewing' post, the cheapest ad at $0.60 a sign-up."
   },
   "labels": {},
   "metrics": {
@@ -133,26 +132,26 @@
     "appointments_showed": 0,
     "cost_per_booking": null,
     "cost_per_message": null,
-    "cpl": 0.86,
+    "cpl": 0.8,
     "crm_leads": 0,
     "crm_leads_raw": 0,
-    "ctr": 0.031238,
+    "ctr": 0.037862,
     "google_conversions": 0,
     "google_spend": 0,
-    "impressions": 10340,
-    "landing_page_views": 300,
-    "link_clicks": 323,
+    "impressions": 8399,
+    "landing_page_views": 287,
+    "link_clicks": 318,
     "messages": 0,
     "meta_cpl": null,
     "meta_crm_leads": null,
-    "meta_spend": 236.6,
+    "meta_spend": 211.76,
     "odoo_leads": 0,
     "odoo_order_value": 0,
     "odoo_orders": 0,
     "odoo_won": 0,
-    "pixel_leads": 274,
-    "reach": 6251,
-    "spend": 236.6,
+    "pixel_leads": 265,
+    "reach": 5632,
+    "spend": 211.76,
     "tiktok_leads": 0,
     "tiktok_spend": 0
   },
@@ -161,26 +160,26 @@
     "appointments_showed": 0,
     "cost_per_booking": null,
     "cost_per_message": null,
-    "cpl": 1.02,
+    "cpl": 0.86,
     "crm_leads": 0,
     "crm_leads_raw": 0,
-    "ctr": 0.037078,
+    "ctr": 0.031223,
     "google_conversions": 0,
     "google_spend": 0,
-    "impressions": 9008,
-    "landing_page_views": 294,
-    "link_clicks": 334,
+    "impressions": 10345,
+    "landing_page_views": 300,
+    "link_clicks": 323,
     "messages": 0,
     "meta_cpl": null,
     "meta_crm_leads": null,
-    "meta_spend": 240.91,
+    "meta_spend": 236.78,
     "odoo_leads": 0,
     "odoo_order_value": 0,
     "odoo_orders": 0,
     "odoo_won": 0,
-    "pixel_leads": 237,
-    "reach": 5384,
-    "spend": 240.91,
+    "pixel_leads": 274,
+    "reach": 6257,
+    "spend": 236.78,
     "tiktok_leads": 0,
     "tiktok_spend": 0
   },
@@ -189,64 +188,64 @@
   "segments": [],
   "top_ads": [
     {
-      "ad_name": "DCT- IMG- Winner Iterations- Subscribe",
-      "campaign_name": "KS- COLD- Redlands Now.Com- Lead Conversion-CBO",
-      "cost_per_result": 0.67,
-      "crm_leads": null,
-      "hook": "Image. Opens 'RedlandsNow didn't launch. It detonated.', a hometown newsletter growth story, headline 'fastest-growing newsletter', free subscribe offer.",
-      "link_clicks": 163,
-      "messages": 0,
-      "pixel_leads": 153,
-      "preview_url": "https://fb.me/1XvnrqHEkqqSSDx",
-      "spend": 102.01
-    },
-    {
       "ad_name": "11.18.26-CONTROL- EP-122143745613032511- LEARN",
-      "campaign_name": "KS- COLD- Redlands Now.Com- Lead Conversion-CBO",
-      "cost_per_result": 0.93,
+      "campaign_name": "KS- COLD- Redlands Now.Com- Lead Conversion-CBO- Scaled Back 12.16.2026",
+      "cost_per_result": 0.6,
       "crm_leads": null,
       "hook": "Existing post. Opens 'Something big is brewing in town.', says locals are flocking to the newsletter, 'claim your spot' subscribe offer.",
-      "link_clicks": 81,
+      "link_clicks": 144,
       "messages": 0,
-      "pixel_leads": 55,
-      "preview_url": "https://fb.me/2jl5JmWgUVpr8em",
-      "spend": 51.1
+      "pixel_leads": 133,
+      "preview_url": "https://fb.me/2eZAJJvqXLBuVOV",
+      "spend": 79.93
     },
     {
-      "ad_name": "DCT-IMG - Weekend Plans Iteration- Text/GIF-LEARN",
-      "campaign_name": "KS- COLD- Redlands Now.Com- Lead Conversion-CBO",
-      "cost_per_result": 0.85,
+      "ad_name": "DCT- IMG- Winner Iterations- Subscribe",
+      "campaign_name": "KS- COLD- Redlands Now.Com- Lead Conversion-CBO- Scaled Back 12.16.2026",
+      "cost_per_result": 0.65,
       "crm_leads": null,
-      "hook": "Text and GIF image. Same 'It detonated' growth story and 'fastest-growing newsletter' headline, free subscribe offer.",
-      "link_clicks": 28,
+      "hook": "Image. Opens 'RedlandsNow didn't launch. It detonated.', a hometown newsletter growth story, headline 'fastest-growing newsletter', free subscribe offer.",
+      "link_clicks": 117,
       "messages": 0,
-      "pixel_leads": 32,
-      "preview_url": "https://fb.me/24oR1PwxsDkqN7A",
-      "spend": 27.36
+      "pixel_leads": 105,
+      "preview_url": "https://fb.me/2kNj0xU48pi8DOI",
+      "spend": 68.08
     },
     {
       "ad_name": "DCT-IMG - Weekend Plans Iteration- LEARN",
-      "campaign_name": "KS- COLD- Redlands Now.Com- Lead Conversion-CBO",
-      "cost_per_result": 1.18,
+      "campaign_name": "KS- COLD- Redlands Now.Com- Lead Conversion-CBO- Scaled Back 12.16.2026",
+      "cost_per_result": 1.44,
       "crm_leads": null,
       "hook": "Image. Same 'It detonated' growth story and 'fastest-growing newsletter' headline, free subscribe offer.",
-      "link_clicks": 32,
+      "link_clicks": 28,
       "messages": 0,
-      "pixel_leads": 23,
-      "preview_url": "https://fb.me/2dNYJOWBhumVDlR",
-      "spend": 27.17
+      "pixel_leads": 19,
+      "preview_url": "https://fb.me/29OO5EjVh25r1co",
+      "spend": 27.42
+    },
+    {
+      "ad_name": "DCT-IMG - Weekend Plans Iteration- Text/GIF-LEARN",
+      "campaign_name": "KS- COLD- Redlands Now.Com- Lead Conversion-CBO- Scaled Back 12.16.2026",
+      "cost_per_result": 3.21,
+      "crm_leads": null,
+      "hook": "Text and GIF image. Same 'It detonated' growth story and 'fastest-growing newsletter' headline, free subscribe offer.",
+      "link_clicks": 17,
+      "messages": 0,
+      "pixel_leads": 6,
+      "preview_url": "https://fb.me/2cG1pns7uX8XTT5",
+      "spend": 19.23
     },
     {
       "ad_name": "4.12.26-CONTROL- EP-122117716869032511- LEARN",
-      "campaign_name": "KS- COLD- Redlands Now.Com- Lead Conversion-CBO",
-      "cost_per_result": 2.86,
+      "campaign_name": "KS- COLD- Redlands Now.Com- Lead Conversion-CBO- Scaled Back 12.16.2026",
+      "cost_per_result": 3.01,
       "crm_leads": null,
       "hook": "Existing post. Opens 'What should we do this weekend in the Redlands area?', weekly picks of local events and new restaurants, sign-up offer.",
-      "link_clicks": 10,
+      "link_clicks": 8,
       "messages": 0,
-      "pixel_leads": 4,
-      "preview_url": "https://fb.me/1Yq2yNUZekHeSyL",
-      "spend": 11.45
+      "pixel_leads": 2,
+      "preview_url": "https://fb.me/2cfWGEgKSUZe68s",
+      "spend": 6.02
     }
   ],
   "unavailable": [
@@ -272,7 +271,7 @@
         "ok": true
       },
       {
-        "detail": "meta 236.60, google 0.00, tiktok 0.00, total 236.60",
+        "detail": "meta 211.76, google 0.00, tiktok 0.00, total 211.76",
         "name": "spend",
         "ok": true
       },
@@ -287,7 +286,7 @@
         "ok": true
       },
       {
-        "detail": "expected 0.86, got 0.86",
+        "detail": "expected 0.8, got 0.8",
         "name": "cpl",
         "ok": true
       },
@@ -317,7 +316,7 @@
         "ok": true
       },
       {
-        "detail": "raw rows by date: 2026-12-04=2; report has no daily audit rows",
+        "detail": "raw rows by date: 2026-12-11=2; report has no daily audit rows",
         "name": "raw_rows_covered",
         "ok": true
       },
@@ -332,7 +331,7 @@
         "ok": true
       },
       {
-        "detail": "meta pixel leads 274.00, CRM leads 0",
+        "detail": "meta pixel leads 265.00, CRM leads 0",
         "name": "tracking_drift",
         "ok": true
       }
@@ -340,8 +339,8 @@
     "status": "pass"
   },
   "window": {
-    "end": "2026-12-10",
-    "label": "Dec 4 to Dec 10",
-    "start": "2026-12-04"
+    "end": "2026-12-17",
+    "label": "Dec 11 to Dec 17",
+    "start": "2026-12-11"
   }
 }
